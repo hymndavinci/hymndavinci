@@ -18,12 +18,12 @@
   <line x1="220.0" y1="232.0" x2="220.0" y2="374.0" stroke="#2a3350" stroke-width="1" />
   <line x1="220.0" y1="232.0" x2="97.0" y2="303.0" stroke="#2a3350" stroke-width="1" />
   <line x1="220.0" y1="232.0" x2="97.0" y2="161.0" stroke="#2a3350" stroke-width="1" />
-  <polygon points="220.0,90.0 232.3,224.9 291.3,273.2 220.0,246.2 162.2,265.4 211.4,227.0" fill="#5dc9f2" fill-opacity="0.25" stroke="#5dc9f2" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="220.0,90.0 232.3,224.9 293.8,274.6 220.0,246.2 163.4,264.7 211.4,227.0" fill="#5dc9f2" fill-opacity="0.25" stroke="#5dc9f2" stroke-width="2" stroke-linejoin="round" />
   <circle cx="220.0" cy="90.0" r="3.5" fill="#e8384f" />
   <circle cx="232.3" cy="224.9" r="3.5" fill="#e8384f" />
-  <circle cx="291.3" cy="273.2" r="3.5" fill="#e8384f" />
+  <circle cx="293.8" cy="274.6" r="3.5" fill="#e8384f" />
   <circle cx="220.0" cy="246.2" r="3.5" fill="#e8384f" />
-  <circle cx="162.2" cy="265.4" r="3.5" fill="#e8384f" />
+  <circle cx="163.4" cy="264.7" r="3.5" fill="#e8384f" />
   <circle cx="211.4" cy="227.0" r="3.5" fill="#e8384f" />
   <text x="220.0" y="74.0" text-anchor="middle" class="lab">TypeScript</text><text x="220.0" y="89.0" text-anchor="middle" class="val">42%</text>
   <text x="356.8" y="153.0" text-anchor="start" class="lab">Python</text><text x="356.8" y="168.0" text-anchor="start" class="val">4%</text>
