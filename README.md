@@ -1,41 +1,56 @@
-## `$ whoami`
+<div align="center">
+  <a href="https://www.hymndavinci.my.id">
+    <img alt="bintang (@hymndavinci) — Web developer building self-hosted infrastructure, AI gateways & dark-mode tools" src="./assets/profile.svg" width="100%" />
+  </a>
+</div>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/hymndavinci/hymndavinci/refs/heads/main/assets/profile.svg" alt="animated ascii profile card" width="100%" />
-</p>
+<br />
 
----
+### Selected Work
 
-## `$ cat tech-stack.yaml`
+| Project | Overview | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[`bunny`](https://github.com/hymndavinci/bunny)** <sup>`OPEN SOURCE`</sup> | Self-hosted multi-account Discord presence, Lavalink v4 audio, voice recorder, Go Live streaming & React 19 OLED monochrome console in a single Node.js process. | `Node.js` `React 19` `TypeScript` `Express 5` | [Repo](https://github.com/hymndavinci/bunny) · [Live](https://www.bunnyjellycat.my.id) |
+| **[Hymn Router](https://hymnrouter.my.id)** | Unified AI chat & routing gateway across 9 free LLM endpoints through one clean interface. | `Next.js 16` `React 19` `Tailwind v4` | [Live](https://hymnrouter.my.id) |
+| **[HymnGuard](https://hymnguard.vercel.app)** | Universal security exposure checker for passwords, emails, usernames, domains, and phone numbers. | `TypeScript` `Next.js` | [Live](https://hymnguard.vercel.app) |
+| **[Portfolio](https://www.hymndavinci.my.id)** | Personal website, selected builds, and frontend experiments. | `Next.js` `Prisma` `Tailwind` | [Live](https://www.hymndavinci.my.id) |
 
-| `hymndavinci:~$ cat tech-stack.yaml` | |
-| --- | --- |
-| `├─ ⌨ languages:`<br> <img src="https://skillicons.dev/icons?i=ts,js,python" /> `TypeScript · JavaScript · Python` | `├─ ▣ web:`<br> <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,astro" /> `Next.js · React · Tailwind CSS · Astro` |
-| `├─ ⚙ backend:`<br> <img src="https://skillicons.dev/icons?i=nodejs,discordjs" /> `Node.js · discord.js` | `├─ ▣ databases:`<br> <img src="https://skillicons.dev/icons?i=postgres,prisma,sqlite" /> `PostgreSQL · Prisma · SQLite` |
-| `├─ ☁ deploy_ops:`<br> <img src="https://skillicons.dev/icons?i=vercel,linux,docker,githubactions" /> `Vercel · Linux · Docker · GitHub Actions · Pterodactyl` | `╰─ ◉ tools:`<br> <img src="https://skillicons.dev/icons?i=git,vscode" /> `Git · VS Code` |
-| `status: ready · environment: production` | |
+<br />
 
----
+### Activity
 
-## `$ fastfetch`
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/radar-langs.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/radar-focus.svg" />
+    <img alt="Rolling 52-week GitHub contribution telemetry matrix" src="./assets/radar-langs.svg" width="100%" />
+  </picture>
+</div>
 
-<p>
-<img src="https://raw.githubusercontent.com/hymndavinci/hymndavinci/refs/heads/main/assets/radar-langs.svg" width="49%" />
-<img src="https://raw.githubusercontent.com/hymndavinci/hymndavinci/refs/heads/main/assets/radar-focus.svg" width="49%" />
-</p>
+<br />
 
-`signals: language_radar · focus_radar · status: healthy`
+### Stack & Tooling
 
----
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat&logo=typescript&logoColor=fafafa) ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat&logo=javascript&logoColor=fafafa) ![Python](https://img.shields.io/badge/Python-111111?style=flat&logo=python&logoColor=fafafa) |
+| **Web & UI** | ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat&logo=nextdotjs&logoColor=fafafa) ![React](https://img.shields.io/badge/React_19-111111?style=flat&logo=react&logoColor=fafafa) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=flat&logo=tailwindcss&logoColor=fafafa) ![Astro](https://img.shields.io/badge/Astro-111111?style=flat&logo=astro&logoColor=fafafa) |
+| **Backend & Data** | ![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat&logo=nodedotjs&logoColor=fafafa) ![Express](https://img.shields.io/badge/Express-111111?style=flat&logo=express&logoColor=fafafa) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat&logo=postgresql&logoColor=fafafa) ![Prisma](https://img.shields.io/badge/Prisma-111111?style=flat&logo=prisma&logoColor=fafafa) ![SQLite](https://img.shields.io/badge/SQLite-111111?style=flat&logo=sqlite&logoColor=fafafa) |
+| **Infra & Ops** | ![Linux](https://img.shields.io/badge/Linux-111111?style=flat&logo=linux&logoColor=fafafa) ![Docker](https://img.shields.io/badge/Docker-111111?style=flat&logo=docker&logoColor=fafafa) ![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat&logo=vercel&logoColor=fafafa) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111111?style=flat&logo=githubactions&logoColor=fafafa) ![Git](https://img.shields.io/badge/Git-111111?style=flat&logo=git&logoColor=fafafa) |
 
-## `$ connect --socials`
+<br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FFDC00?style=for-the-badge&logo=googlechrome&logoColor=black)](https://www.hymndavinci.my.id)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/cahay4ngkasa)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dgmK9F2tvc)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hymndavinci@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hymndavinci)
+<div align="center">
 
-Dibuat dengan 💖 dan banyak kopi dari Purbalingga, Indonesia · @hymndavinci
+[![Portfolio](https://img.shields.io/badge/hymndavinci.my.id-0a0a0a?style=flat&logo=vercel&logoColor=fafafa)](https://www.hymndavinci.my.id)
+[![Telegram](https://img.shields.io/badge/Telegram-0a0a0a?style=flat&logo=telegram&logoColor=fafafa)](https://t.me/cahay4ngkasa)
+[![Discord](https://img.shields.io/badge/Discord-0a0a0a?style=flat&logo=discord&logoColor=fafafa)](https://discord.gg/dgmK9F2tvc)
+[![Email](https://img.shields.io/badge/hymndavinci%40gmail.com-0a0a0a?style=flat&logo=gmail&logoColor=fafafa)](mailto:hymndavinci@gmail.com)
 
-<!-- Card generated by scripts/generate_card.py (ascii-profile-card template, MIT) + scripts/generate_radars.py — stats refresh daily via GitHub Actions. -->
+<br />
+
+<sub>Purbalingga, Indonesia · Crafted with precision & too much coffee · <b>@hymndavinci</b></sub>
+
+</div>
+
+<!-- Profile SVGs generated by scripts/generate_profile.py — synced daily via GitHub Actions. -->
