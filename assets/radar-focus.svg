@@ -414,6 +414,7 @@
     <rect x="864.0" y="116.4" width="12.0" height="11.0" rx="2.2" fill="#09090b" />
     <rect x="864.0" y="130.6" width="12.0" height="11.0" rx="2.2" fill="#09090b" />
     <rect x="864.0" y="144.8" width="12.0" height="11.0" rx="2.2" fill="#c8dafc" />
+    <rect x="864.0" y="159.0" width="12.0" height="11.0" rx="2.2" fill="#f1f1f4" stroke="#e4e4e7" stroke-width="0.75" />
 
     <!-- Footer metadata + legend -->
     <text x="24" y="206" class="foot">PUBLIC + PRIVATE CONTRIBUTIONS · GITHUB GRAPHQL (53 WEEKS)</text>
