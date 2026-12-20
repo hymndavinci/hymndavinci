@@ -10,7 +10,7 @@
 
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[`radar`](https://github.com/hymndavinci/radar)** <sup>`DAILY`</sup> | Automated daily archive of 5 curated AI, agent, developer-tool & open-source GitHub repositories. | `Python` `Markdown` `GitHub Actions` | [Repo](https://github.com/hymndavinci/radar) |
+| **[`radar`](https://github.com/hymndavinci/radar)** <sup>`DAILY`</sup> | Automated daily archive of 5 curated AI, agent, developer-tool & open-source GitHub repositories. | `Python` `Markdown` `Cron` | [Repo](https://github.com/hymndavinci/radar) |
 | **[Hymn Router](https://hymnrouter.my.id)** | Unified AI chat & routing gateway across 9 free LLM endpoints through one clean interface. | `Next.js 16` `React 19` `Tailwind v4` | [Live](https://hymnrouter.my.id) |
 | **[HymnGuard](https://hymnguard.vercel.app)** | Universal security exposure checker for passwords, emails, usernames, domains, and phone numbers. | `TypeScript` `Next.js` | [Live](https://hymnguard.vercel.app) |
 | **[Portfolio](https://hymndavinci.me)** | Personal website, selected builds, and frontend experiments. | `Next.js` `Prisma` `Tailwind` | [Live](https://hymndavinci.me) |
