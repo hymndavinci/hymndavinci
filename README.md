@@ -11,11 +11,18 @@
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[`radar`](https://github.com/hymndavinci/radar)** <sup>`DAILY`</sup> | Automated daily archive of 5 curated AI, agent, developer-tool & open-source GitHub repositories. | `Python` `Markdown` `Cron` | [Repo](https://github.com/hymndavinci/radar) |
+| **[`netwatch`](https://github.com/hymndavinci/netwatch)** <sup>`OPEN SOURCE`</sup> | Zero-dependency Python HTTP uptime & TLS expiry watchdog with Telegram/Discord webhook alerts. | `Python` `stdlib` `Cron` | [Repo](https://github.com/hymndavinci/netwatch) |
 | **[Hymn Router](https://hymnrouter.my.id)** | Unified AI chat & routing gateway across 9 free LLM endpoints through one clean interface. | `Next.js 16` `React 19` `Tailwind v4` | [Live](https://hymnrouter.my.id) |
 | **[HymnGuard](https://hymnguard.vercel.app)** | Universal security exposure checker for passwords, emails, usernames, domains, and phone numbers. | `TypeScript` `Next.js` | [Live](https://hymnguard.vercel.app) |
 | **[Portfolio](https://hymndavinci.me)** | Personal website, selected builds, and frontend experiments. | `Next.js` `Prisma` `Tailwind` | [Live](https://hymndavinci.me) |
 
 <br />
+
+### Latest Radar
+
+<!-- RADAR:START -->
+**2026-12-20** · [`Leonxlnx/cinetic`](https://github.com/Leonxlnx/cinetic), [`fastrepl/anarlog`](https://github.com/fastrepl/anarlog), [`HiveForensics-AI/knolo-core`](https://github.com/HiveForensics-AI/knolo-core), [`0x4m4/hexstrike-ai`](https://github.com/0x4m4/hexstrike-ai), [`antirez/ds4`](https://github.com/antirez/ds4) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-20.md)
+<!-- RADAR:END -->
 
 ### Activity
 
