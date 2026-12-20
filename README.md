@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://www.hymndavinci.my.id">
+  <a href="https://hymndavinci.me">
     <img alt="bintang (@hymndavinci) — Web developer building self-hosted infrastructure, AI gateways & dark-mode tools" src="./assets/profile.svg" width="100%" />
   </a>
 </div>
@@ -10,10 +10,10 @@
 
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[`bunny`](https://github.com/hymndavinci/bunny)** <sup>`OPEN SOURCE`</sup> | Self-hosted multi-account Discord presence, Lavalink v4 audio, voice recorder, Go Live streaming & React 19 OLED monochrome console in a single Node.js process. | `Node.js` `React 19` `TypeScript` `Express 5` | [Repo](https://github.com/hymndavinci/bunny) · [Live](https://www.bunnyjellycat.my.id) |
+| **[`radar`](https://github.com/hymndavinci/radar)** <sup>`DAILY`</sup> | Automated daily archive of 5 curated AI, agent, developer-tool & open-source GitHub repositories. | `Python` `Markdown` `GitHub Actions` | [Repo](https://github.com/hymndavinci/radar) |
 | **[Hymn Router](https://hymnrouter.my.id)** | Unified AI chat & routing gateway across 9 free LLM endpoints through one clean interface. | `Next.js 16` `React 19` `Tailwind v4` | [Live](https://hymnrouter.my.id) |
 | **[HymnGuard](https://hymnguard.vercel.app)** | Universal security exposure checker for passwords, emails, usernames, domains, and phone numbers. | `TypeScript` `Next.js` | [Live](https://hymnguard.vercel.app) |
-| **[Portfolio](https://www.hymndavinci.my.id)** | Personal website, selected builds, and frontend experiments. | `Next.js` `Prisma` `Tailwind` | [Live](https://www.hymndavinci.my.id) |
+| **[Portfolio](https://hymndavinci.me)** | Personal website, selected builds, and frontend experiments. | `Next.js` `Prisma` `Tailwind` | [Live](https://hymndavinci.me) |
 
 <br />
 
@@ -42,7 +42,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/hymndavinci.my.id-0a0a0a?style=flat&logo=vercel&logoColor=fafafa)](https://www.hymndavinci.my.id)
+[![Portfolio](https://img.shields.io/badge/hymndavinci.me-0a0a0a?style=flat&logo=vercel&logoColor=fafafa)](https://hymndavinci.me)
 [![Telegram](https://img.shields.io/badge/Telegram-0a0a0a?style=flat&logo=telegram&logoColor=fafafa)](https://t.me/cahay4ngkasa)
 [![Discord](https://img.shields.io/badge/Discord-0a0a0a?style=flat&logo=discord&logoColor=fafafa)](https://discord.gg/dgmK9F2tvc)
 [![Email](https://img.shields.io/badge/hymndavinci%40gmail.com-0a0a0a?style=flat&logo=gmail&logoColor=fafafa)](mailto:hymndavinci@gmail.com)
