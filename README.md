@@ -21,7 +21,7 @@
 ### Latest Radar
 
 <!-- RADAR:START -->
-**2026-12-20** · [`Leonxlnx/cinetic`](https://github.com/Leonxlnx/cinetic), [`fastrepl/anarlog`](https://github.com/fastrepl/anarlog), [`HiveForensics-AI/knolo-core`](https://github.com/HiveForensics-AI/knolo-core), [`0x4m4/hexstrike-ai`](https://github.com/0x4m4/hexstrike-ai), [`antirez/ds4`](https://github.com/antirez/ds4) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-20.md)
+**2026-12-21** · [`google/GNM`](https://github.com/google/GNM), [`1jehuang/jcode`](https://github.com/1jehuang/jcode), [`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio), [`openhackai/OpenHack`](https://github.com/openhackai/OpenHack), [`ag-ui-protocol/ag-ui`](https://github.com/ag-ui-protocol/ag-ui) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-21.md)
 <!-- RADAR:END -->
 
 ### Activity
