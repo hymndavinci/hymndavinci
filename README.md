@@ -6,6 +6,18 @@
 
 <br />
 
+### Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/radar-langs.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/radar-focus.svg" />
+    <img alt="Rolling 52-week GitHub contribution telemetry matrix" src="./assets/radar-langs.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
 ### Selected Work
 
 | Project | Overview | Stack | Links |
@@ -24,17 +36,7 @@
 **2026-12-22** · [`NVIDIA/garak`](https://github.com/NVIDIA/garak), [`affaan-m/ECC`](https://github.com/affaan-m/ECC), [`HKUDS/Vibe-Trading`](https://github.com/HKUDS/Vibe-Trading), [`deepseek-ai/3FS`](https://github.com/deepseek-ai/3FS), [`HuskerMinion/techo5`](https://github.com/HuskerMinion/techo5) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-22.md)
 <!-- RADAR:END -->
 
-### Activity
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/radar-langs.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/radar-focus.svg" />
-    <img alt="Rolling 52-week GitHub contribution telemetry matrix" src="./assets/radar-langs.svg" width="100%" />
-  </picture>
-</div>
-
-<br />
 
 ### Stack & Tooling
 
