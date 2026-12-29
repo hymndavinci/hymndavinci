@@ -22,7 +22,7 @@
 
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[`radar`](https://github.com/hymndavinci/radar)** <sup>`DAILY`</sup> | Automated daily archive of 5 curated AI, agent, developer-tool & open-source GitHub repositories. | `Python` `Markdown` `Cron` | [Repo](https://github.com/hymndavinci/radar) |
+| **[`radar`](https://github.com/hymndavinci/radar)** <sup>`DAILY`</sup> | Automated daily archive of 5 curated AI, agent, developer-tool & open-source GitHub repositories. | `Node.js` `Markdown` `GitHub Actions` | [Repo](https://github.com/hymndavinci/radar) |
 | **[`netwatch`](https://github.com/hymndavinci/netwatch)** <sup>`OPEN SOURCE`</sup> | Zero-dependency Python HTTP uptime & TLS expiry watchdog with Telegram/Discord webhook alerts. | `Python` `stdlib` `Cron` | [Repo](https://github.com/hymndavinci/netwatch) |
 | **[Hymn Router](https://hymnrouter.my.id)** | Unified AI chat & routing gateway across 9 free LLM endpoints through one clean interface. | `Next.js 16` `React 19` `Tailwind v4` | [Live](https://hymnrouter.my.id) |
 | **[HymnGuard](https://hymnguard.vercel.app)** | Universal security exposure checker for passwords, emails, usernames, domains, and phone numbers. | `TypeScript` `Next.js` | [Live](https://hymnguard.vercel.app) |
@@ -33,10 +33,10 @@
 ### Latest Radar
 
 <!-- RADAR:START -->
-**2026-12-22** · [`NVIDIA/garak`](https://github.com/NVIDIA/garak), [`affaan-m/ECC`](https://github.com/affaan-m/ECC), [`HKUDS/Vibe-Trading`](https://github.com/HKUDS/Vibe-Trading), [`deepseek-ai/3FS`](https://github.com/deepseek-ai/3FS), [`HuskerMinion/techo5`](https://github.com/HuskerMinion/techo5) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-22.md)
+**2026-12-29** · [`HKUDS/Game-Anything`](https://github.com/HKUDS/Game-Anything), [`stencil-hq/tern`](https://github.com/stencil-hq/tern), [`KKKKhazix/agent-autoloop`](https://github.com/KKKKhazix/agent-autoloop), [`AienTech/dossier`](https://github.com/AienTech/dossier), [`starixs/StarDive`](https://github.com/starixs/StarDive) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-29.md)
 <!-- RADAR:END -->
 
-
+<br />
 
 ### Stack & Tooling
 
