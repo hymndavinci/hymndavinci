@@ -33,7 +33,7 @@
 ### Latest Radar
 
 <!-- RADAR:START -->
-**2026-12-29** · [`HKUDS/Game-Anything`](https://github.com/HKUDS/Game-Anything), [`stencil-hq/tern`](https://github.com/stencil-hq/tern), [`KKKKhazix/agent-autoloop`](https://github.com/KKKKhazix/agent-autoloop), [`AienTech/dossier`](https://github.com/AienTech/dossier), [`starixs/StarDive`](https://github.com/starixs/StarDive) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-29.md)
+**2026-12-30** · [`future-agi/omega`](https://github.com/future-agi/omega), [`INK-Q/agy-fast`](https://github.com/INK-Q/agy-fast), [`sherwinvishesh/bungee`](https://github.com/sherwinvishesh/bungee), [`resarytrew/bookworm`](https://github.com/resarytrew/bookworm), [`LocalMaxxer/LocalMaxxer`](https://github.com/LocalMaxxer/LocalMaxxer) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-30.md)
 <!-- RADAR:END -->
 
 <br />
