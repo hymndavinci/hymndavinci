@@ -33,7 +33,7 @@
 ### Latest Radar
 
 <!-- RADAR:START -->
-**2026-12-30** · [`future-agi/omega`](https://github.com/future-agi/omega), [`INK-Q/agy-fast`](https://github.com/INK-Q/agy-fast), [`sherwinvishesh/bungee`](https://github.com/sherwinvishesh/bungee), [`resarytrew/bookworm`](https://github.com/resarytrew/bookworm), [`LocalMaxxer/LocalMaxxer`](https://github.com/LocalMaxxer/LocalMaxxer) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-30.md)
+**2026-12-31** · [`lemomo-ai/lemo-opuscar`](https://github.com/lemomo-ai/lemo-opuscar), [`RMvdesi/obsidian-prism`](https://github.com/RMvdesi/obsidian-prism), [`n8n-io/nod`](https://github.com/n8n-io/nod), [`NiazMorshed2007/reanimate`](https://github.com/NiazMorshed2007/reanimate), [`Joker-x-dev/DeftHand`](https://github.com/Joker-x-dev/DeftHand) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-31.md)
 <!-- RADAR:END -->
 
 <br />
