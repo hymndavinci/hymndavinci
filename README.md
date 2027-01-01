@@ -33,7 +33,7 @@
 ### Latest Radar
 
 <!-- RADAR:START -->
-**2026-12-31** · [`lemomo-ai/lemo-opuscar`](https://github.com/lemomo-ai/lemo-opuscar), [`RMvdesi/obsidian-prism`](https://github.com/RMvdesi/obsidian-prism), [`n8n-io/nod`](https://github.com/n8n-io/nod), [`NiazMorshed2007/reanimate`](https://github.com/NiazMorshed2007/reanimate), [`Joker-x-dev/DeftHand`](https://github.com/Joker-x-dev/DeftHand) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2026-12-31.md)
+**2027-01-01** · [`DeadInternetStudios/wet-pixels`](https://github.com/DeadInternetStudios/wet-pixels), [`farrashaykar/not-just-x`](https://github.com/farrashaykar/not-just-x), [`CzzzzzzJ/mdldm-maitian`](https://github.com/CzzzzzzJ/mdldm-maitian), [`scrolltide/ai-studio-skill`](https://github.com/scrolltide/ai-studio-skill), [`mw00/MayaEngine`](https://github.com/mw00/MayaEngine) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2027-01-01.md)
 <!-- RADAR:END -->
 
 <br />
