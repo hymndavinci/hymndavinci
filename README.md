@@ -33,7 +33,7 @@
 ### Latest Radar
 
 <!-- RADAR:START -->
-**2027-01-01** · [`DeadInternetStudios/wet-pixels`](https://github.com/DeadInternetStudios/wet-pixels), [`farrashaykar/not-just-x`](https://github.com/farrashaykar/not-just-x), [`CzzzzzzJ/mdldm-maitian`](https://github.com/CzzzzzzJ/mdldm-maitian), [`scrolltide/ai-studio-skill`](https://github.com/scrolltide/ai-studio-skill), [`mw00/MayaEngine`](https://github.com/mw00/MayaEngine) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2027-01-01.md)
+**2027-01-02** · [`microsoft/FreeHand`](https://github.com/microsoft/FreeHand), [`haydenschmitty/floorplan`](https://github.com/haydenschmitty/floorplan), [`KinGao294/voicedive`](https://github.com/KinGao294/voicedive), [`oil-oil/oil-ui`](https://github.com/oil-oil/oil-ui), [`Exploit-Garbage/Plumb`](https://github.com/Exploit-Garbage/Plumb) — [Read digest](https://github.com/hymndavinci/radar/blob/main/digests/2027-01-02.md)
 <!-- RADAR:END -->
 
 <br />
